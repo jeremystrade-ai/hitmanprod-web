@@ -271,7 +271,7 @@
           <a href="https://paypal.me/daviddream3d" target="_blank" style="background: var(--green); color: white; padding: 0.5rem 1rem; border-radius: 6px; text-decoration: none; font-weight: 500; margin-right: 0.5rem;">$10 USD - ${riddim.title}</a>
           <a href="mailto:daviddream3d@gmail.com?subject=Compra%20Riddim%3A%20${encodeURIComponent(riddim.title)}" style="background: var(--yellow); color: var(--bg); padding: 0.5rem 1rem; border-radius: 6px; text-decoration: none; font-weight: 500;">Enviar Correo</a>
         </div>
-        <audio preload="metadata" src="${riddim.preview}"></audio>
+        <audio controls preload="metadata" src="${riddim.preview}" style="width: 100%; margin-top: 0.5rem; border-radius: 8px;"></audio>
       `;
       grid.appendChild(card);
     });
